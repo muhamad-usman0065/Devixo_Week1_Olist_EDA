@@ -134,7 +134,7 @@ Created 12 visualizations covering:
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/muhamad-usman0065/Devixo_Week1_Olist_EDA.git
 ```
 
 ### 2. Open the Project Folder
